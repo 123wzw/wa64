@@ -1,0 +1,15 @@
+# Material file for Wiring Path Tool
+
+newmtl default_material
+Ka 0.2 0.2 0.2
+Kd 0.8 0.8 0.8
+Ks 0.5 0.5 0.5
+Ns 50.0
+illum 2
+
+newmtl wire_red
+Ka 0.3 0.1 0.1
+Kd 1.0 0.2 0.2
+Ks 0.6 0.3 0.3
+Ns 60.0
+illum 2
